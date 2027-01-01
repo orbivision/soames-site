@@ -17,6 +17,7 @@ export default defineConfig({
       // ORBI-88: the public origin, so blog posts can share an absolute og:image. It also
       // turns on a self-referencing canonical + og:url on every page (ORBI-82).
       siteUrl: 'https://soames.app',
+      yoast: true,
     }),
   ],
 });
